@@ -10,19 +10,23 @@
 
 ##### Comments:
 
-The method itself (`getLHSType`) may be highlighted.
-
 ### Change Return Type
 
 ![changeReturnType.png](changeReturnType.png)
+
+##### Comments:
 
 ### Rename and Change Parameter Type
 
 ![RenameAndChangeParameterType.png](RenameAndChangeParameterType.png)
 
+##### Comments:
+
 ### Rename Method
 
 ![RenameMethod.png](RenameMethod.png)
+
+##### Comments:
 
 ### Extract Variable
 
@@ -30,23 +34,29 @@ The method itself (`getLHSType`) may be highlighted.
 
 ##### Comments:
 
-It seems too much is highlighted.
-
 ### Extract Method
 
 ![ExtractMethod.png](ExtractMethod.png)
+
+##### Comments:
 
 ### Add Parameter
 
 ![AddParameter.png](AddParameter.png)
 
+##### Comments:
+
 ### Inline Variable
 
 ![InlineVariable.png](InlineVariable.png)
 
+##### Comments:
+
 ### Change Variable Type
 
 ![ChangeVariableType.png](ChangeVariableType.png)
+
+##### Comments:
 
 ### Extract Superclass
 
@@ -58,23 +68,29 @@ Nothing is highlighted.
 
 ![ParameterizeAttribute.png](ParameterizeAttribute.png)
 
+##### Comments:
+
 ### Move Method
 
 ![MoveMethod.png](MoveMethod.png)
+
+##### Comments:
 
 ### Push Down Attribute
 
 ![PushDownAttribute.png](PushDownAttribute.png)
 
+##### Comments:
+
 ### Push Down Attribute
 
 ![PushDownMethod.png](PushDownMethod.png)
+
+##### Comments:
 
 ### Extract and move method
 
 ![ExtractAndMoveMethod.png](ExtractAndMoveMethod.png)
 
 ##### Comments:
-
-It seems too much is highlighted. (237f37d7 and 87f2efb0 - commits)
 
