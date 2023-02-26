@@ -25,6 +25,20 @@ Instead of highlighting `VariableDeclaration getOriginalVariable()` and `Variabl
 
 `getType()` returns `UMLType` object which has a `LocationInfo`
 
+### Extract Variable
+
+![ExtractVariable.png](ExtractVariable.png)
+
+##### Comments:
+
+You case use `List<LeafMapping> getSubExpressionMappings()`
+
+`LeafMapping.getFragment1()` will give you the expression that was extracted from the left.
+
+`LeafMapping.getFragment2()` will give you the initializer of the extracted variable to the right.
+
+If the `List.size()` > 1, then it is a case of multi-mapping, where more than one expression from the left were extracted to the same variable initializer to the right.
+
 ### Inline Method
 
 ![InlineMethod.png](InlineMethod.png)
@@ -46,12 +60,6 @@ Instead of highlighting `VariableDeclaration getOriginalVariable()` and `Variabl
 ### Rename Method
 
 ![RenameMethod.png](RenameMethod.png)
-
-##### Comments:
-
-### Extract Variable
-
-![ExtractVariable.png](ExtractVariable.png)
 
 ##### Comments:
 
