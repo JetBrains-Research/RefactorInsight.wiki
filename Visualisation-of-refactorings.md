@@ -4,6 +4,17 @@
 
 [Issue](https://github.com/JetBrains-Research/RefactorInsight/issues/104)
 
+**FIX**
+
+Class `UMLModifier` was introduced that provides LocationInfo
+
+All AddXXXXModifier refactorings have a method `UMLModifier getAddedModifier()`
+
+All RemoveXXXXModifier refactorings have a method `UMLModifier getRemovedModifier()`
+
+All ChangeXXXXAccessModifier refactorings have two methods `UMLModifier getOldModifier()` and `UMLModifier getNewModifier()`
+**Note** These methods will return `null` if the modifier is `package-private`, because for `package-private` access no keyword is used.
+
 ### Inline Method
 
 ![InlineMethod.png](InlineMethod.png)
