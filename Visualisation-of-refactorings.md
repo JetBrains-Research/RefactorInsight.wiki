@@ -17,6 +17,7 @@ All ChangeXXXXAccessModifier refactorings have two methods `UMLModifier getOldMo
 
 ### Change Variable/Parameter/Attribute Type
 ![Screenshot from 2023-02-14 14-02-44](https://user-images.githubusercontent.com/1483516/221409450-72cdfe56-74f7-4e3b-9b06-492c9de55a50.png)
+**FIX**
 
 Instead of highlighting `VariableDeclaration getOriginalVariable()` and `VariableDeclaration getChangedTypeVariable()`
 
