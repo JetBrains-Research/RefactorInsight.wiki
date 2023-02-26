@@ -15,6 +15,15 @@ All RemoveXXXXModifier refactorings have a method `UMLModifier getRemovedModifie
 All ChangeXXXXAccessModifier refactorings have two methods `UMLModifier getOldModifier()` and `UMLModifier getNewModifier()`
 **Note** These methods will return `null` if the modifier is `package-private`, because for `package-private` access no keyword is used.
 
+### Change Variable/Parameter/Attribute Type
+![Screenshot from 2023-02-14 14-02-44](https://user-images.githubusercontent.com/1483516/221409450-72cdfe56-74f7-4e3b-9b06-492c9de55a50.png)
+
+Instead of highlighting `VariableDeclaration getOriginalVariable()` and `VariableDeclaration getChangedTypeVariable()`
+
+`getOriginalVariable().getType()` and `getChangedTypeVariable().getType()` should be highlighted.
+
+`getType()` returns `UMLType` object which has a `LocationInfo`
+
 ### Inline Method
 
 ![InlineMethod.png](InlineMethod.png)
