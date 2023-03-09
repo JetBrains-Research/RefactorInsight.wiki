@@ -39,6 +39,10 @@ You case use `List<LeafMapping> getSubExpressionMappings()`
 
 If the `List.size()` > 1, then it is a case of multi-mapping, where more than one expression from the left were extracted to the same variable initializer to the right.
 
+##### Updated visualization:
+
+![New-Extract-Variable.png](New-Extract-Variable.png)
+
 ### Inline Method
 
 ![InlineMethod.png](InlineMethod.png)
